@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://graha-arjuna.vercel.app/sitemap.xml
